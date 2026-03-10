@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⌨️ Type Speed Test</h1>
+            <p>Test your typing speed and accuracy</p>
+        </div>
+
+        <div class="settings">
+            <label for="difficulty">Difficulty Level:</label>
+            <select id="difficulty">
+                <option value="easy">Easy (Common Words)</option>
+                <option value="medium" selected>Medium (Mixed Words)</option>
+                <option value="hard">Hard (Complex Words)</option>
+            </select>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <span class="stat-label">WPM</span>
+                <span class="stat-value" id="wpm">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Accuracy</span>
+                <span class="stat-value" id="accuracy">0%</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Time</span>
+                <span class="stat-value" id="time">60s</span>
+            </div>
+        </div>
+
+        <div class="text-display" id="textDisplay">
+            Click below to start the test...
+        </div>
+
+        <textarea 
+            id="inputArea" 
+            class="input-area" 
+            placeholder="Start typing here... (click to begin)"
+            disabled
+        ></textarea>
+
+        <div class="button-group">
+            <button id="startBtn" class="btn btn-primary">Start Test</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div class="result" id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
